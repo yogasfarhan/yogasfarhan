@@ -1,16 +1,23 @@
-## Hi there 👋
+# Halo, saya yogasfarhan 👋
 
-<!--
-**yogasfarhan/yogasfarhan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Video Content Creator | AI UGC & Shopee Affiliate | Founder hapycby**
 
-Here are some ideas to get you started:
+## Tentang saya
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Saya pendiri **hapycby** (Shopee Affiliate). Saya memproduksi video produk vertikal (UGC) harian secara end-to-end: riset produk berdasarkan data komisi dan penjualan, lalu produksi video, hingga distribusi di Shopee Video, Facebook Reels, dan Threads.
+
+Saya juga mengelola konten tiga kanal YouTube.
+
+## Keahlian
+
+- Canva
+- CapCut
+- AI Video Generation
+- Voice-Over
+- Prompt Engineering
+- Python dasar
+- HTML
+
+## Portofolio
+
+🎬 [Portofolio Video](https://muse.ai/s/portofolio-video-yogas-mohammad-farhan-xxg6xzxzyxgxlsb7/4CobuvfywVZ71gyY3qp4QJHWoE-43YXbfVW2oxftEWQ)
